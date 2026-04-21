@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <!-- ═══════════════════════════════════════════
+       META & SEO
+  ═══════════════════════════════════════════ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BADR-IT SUPPORT — Services IT professionnels au Maroc : installation réseau, configuration routeur, dépannage PC, sécurité informatique. Rapide, fiable et abordable." />
+  <meta name="keywords" content="IT support, réseau, routeur, dépannage PC, sécurité informatique, Maroc, technicien informatique" />
+  <meta name="author" content="Badr — BADR-IT SUPPORT" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="BADR-IT SUPPORT — Solutions IT Professionnelles" />
+  <meta property="og:description" content="Support IT fiable et réactif : réseau, sécurité, dépannage PC au Maroc." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:image"       content="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&auto=format&fit=crop&q=80" />
+
+  <title>BADR-IT SUPPORT — Solutions IT Professionnelles au Maroc</title>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://badr-it.ma/" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       CUSTOM CURSOR
+  ═══════════════════════════════════════════ -->
+  <div class="cursor-dot"   id="cursorDot"   aria-hidden="true"></div>
+  <div class="cursor-ring"  id="cursorRing"  aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       SCROLL PROGRESS BAR
+  ═══════════════════════════════════════════ -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-label="Progression de lecture"></div>
+
+  <!-- ═══════════════════════════════════════════
+       TOAST CONTAINER
+  ═══════════════════════════════════════════ -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE LOADER
+  ═══════════════════════════════════════════ -->
+  <div id="loader" role="status" aria-label="Chargement en cours">
+    <div class="loader-ring"></div>
+    <span class="loader-label">BADR<em>-IT</em></span>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="nav-inner">
+
+      <a href="#accueil" class="logo" aria-label="BADR-IT SUPPORT — Accueil">
+        <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+        BADR<em>-IT</em>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#accueil"      class="nav-link">Accueil</a>
+        <a href="#services"     class="nav-link">Services</a>
+        <a href="#tarifs"       class="nav-link">Tarifs</a>
+        <a href="#apropos"      class="nav-link">À Propos</a>
+        <a href="#temoignages"  class="nav-link">Avis</a>
+        <a href="#contact"      class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark / Light toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Basculer le thème sombre/clair" title="Changer le thème">
+          <i class="fa-solid fa-moon"  id="iconMoon"></i>
+          <i class="fa-solid fa-sun"   id="iconSun"  style="display:none"></i>
+        </button>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile sticky CTA (appears on scroll) -->
+  <div class="mobile-cta" id="mobileCta" aria-hidden="true">
+    <a href="#contact" class="btn btn-primary btn-full">
+      <i class="fa-solid fa-paper-plane"></i> Contactez-moi maintenant
+    </a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section id="accueil" class="hero" aria-label="Présentation principale">
+      <div class="hero-grid"     aria-hidden="true"></div>
+      <div class="orb orb-1"    aria-hidden="true"></div>
+      <div class="orb orb-2"    aria-hidden="true"></div>
+      <div class="orb orb-3"    aria-hidden="true"></div>
+
+      <div class="hero-body">
+
+        <div class="hero-text reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponible · Support IT Professionnel
+          </div>
+
+          <h1 class="hero-h1">
+            Solutions <span class="grad-text">IT</span><br />
+            <span class="hero-brand">BADR&#8209;IT</span><br />
+            <span class="hero-word">SUPPORT</span>
+          </h1>
+
+          <p class="hero-desc">
+            Votre réseau, notre priorité — installation, configuration<br />
+            et dépannage de vos équipements informatiques.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#contact"  class="btn btn-primary btn-magnetic">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contactez-moi
+            </a>
+            <a href="#services" class="btn btn-ghost">
+              <i class="fa-solid fa-grip" aria-hidden="true"></i> Voir les services
+            </a>
+          </div>
+
+          <div class="hero-chips" role="list">
+            <div class="chip" role="listitem"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 100% Satisfaction</div>
+            <div class="chip" role="listitem"><i class="fa-solid fa-bolt"         aria-hidden="true"></i> Intervention 24h</div>
+            <div class="chip" role="listitem"><i class="fa-solid fa-shield-halved"aria-hidden="true"></i> Certifié Sécurisé</div>
+          </div>
+        </div>
+
+        <div class="hero-img-side reveal reveal-right">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=680&auto=format&fit=crop&q=80"
+              alt="Salle de serveurs réseau professionnelle"
+              loading="eager"
+              width="680" height="440"
+              onerror="this.onerror=null;this.src='https://placehold.co/680x440/050e1a/00d4ff?text=BADR-IT+SUPPORT';"
+            />
+            <div class="scan-line" aria-hidden="true"></div>
+            <div class="frame-badge badge-tl" aria-label="Réseau Opérationnel">
+              <i class="fa-solid fa-wifi"          aria-hidden="true"></i>
+              <div><b>Réseau</b><small>Opérationnel</small></div>
+            </div>
+            <div class="frame-badge badge-br" aria-label="Sécurisé 100%">
+              <i class="fa-solid fa-shield-check"  aria-hidden="true"></i>
+              <div><b>Sécurisé</b><small>100%</small></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#services" class="scroll-arrow" aria-label="Défiler vers les services">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TICKER / TRUST BAR
+    ═══════════════════════════════════════════ -->
+    <div class="trust-bar" aria-label="Indicateurs de confiance">
+      <div class="ticker-wrap">
+        <div class="ticker-track">
+          <span><i class="fa-solid fa-star"></i> Service Rapide</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Sécurité Avancée</span>
+          <span><i class="fa-solid fa-network-wired"></i> Réseau Expert</span>
+          <span><i class="fa-solid fa-headset"></i> Support 7j/7</span>
+          <span><i class="fa-solid fa-trophy"></i> 100% Satisfaction</span>
+          <span><i class="fa-solid fa-bolt"></i> Intervention Rapide</span>
+          <span><i class="fa-solid fa-certificate"></i> Professionnel Certifié</span>
+          <span><i class="fa-solid fa-star"></i> Service Rapide</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Sécurité Avancée</span>
+          <span><i class="fa-solid fa-network-wired"></i> Réseau Expert</span>
+          <span><i class="fa-solid fa-headset"></i> Support 7j/7</span>
+          <span><i class="fa-solid fa-trophy"></i> 100% Satisfaction</span>
+          <span><i class="fa-solid fa-bolt"></i> Intervention Rapide</span>
+          <span><i class="fa-solid fa-certificate"></i> Professionnel Certifié</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES
+    ═══════════════════════════════════════════ -->
+    <section id="services" class="section section-dark" aria-labelledby="services-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag" aria-label="Section">Ce que je propose</span>
+          <h2 id="services-title">Mes <span class="grad-text">Services</span></h2>
+          <p>Des prestations IT professionnelles pour particuliers et entreprises</p>
+        </div>
+
+        <div class="svc-grid" role="list">
+
+          <article class="svc-card reveal" style="--delay:.04s" role="listitem">
+            <div class="svc-num" aria-hidden="true">01</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>Installation Réseau</h3>
+            <p>Câblage structuré, switches, bornes Wi-Fi et configuration complète de votre infrastructure réseau sécurisée.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander l'installation réseau">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+          <article class="svc-card reveal" style="--delay:.10s" role="listitem">
+            <div class="svc-num" aria-hidden="true">02</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-router"></i></div>
+            <h3>Configuration Routeur</h3>
+            <p>Paramétrage de routeurs et modems : pare-feu, NAT, VPN, QoS et optimisation de la bande passante.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander la configuration routeur">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+          <article class="svc-card reveal" style="--delay:.16s" role="listitem">
+            <div class="svc-num" aria-hidden="true">03</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-laptop-medical"></i></div>
+            <h3>Dépannage PC</h3>
+            <p>Diagnostic logiciel et matériel, réinstallation de systèmes, suppression de virus et optimisation complète.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander le dépannage PC">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+          <article class="svc-card reveal" style="--delay:.22s" role="listitem">
+            <div class="svc-num" aria-hidden="true">04</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-print"></i></div>
+            <h3>Installation Imprimante</h3>
+            <p>Mise en service locale ou réseau, gestion des pilotes, partage et résolution des problèmes d'impression.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander l'installation imprimante">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+          <article class="svc-card reveal" style="--delay:.28s" role="listitem">
+            <div class="svc-num" aria-hidden="true">05</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Sécurité Informatique</h3>
+            <p>Audit, antivirus, mises à jour critiques, sauvegardes automatiques et formation aux bonnes pratiques.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander la sécurité informatique">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+          <article class="svc-card reveal" style="--delay:.34s" role="listitem">
+            <div class="svc-num" aria-hidden="true">06</div>
+            <div class="svc-ico" aria-hidden="true"><i class="fa-solid fa-headset"></i></div>
+            <h3>Support Technique</h3>
+            <p>Assistance à distance ou sur site pour tous vos problèmes informatiques, disponible et réactif 7j/7.</p>
+            <a href="#contact" class="svc-link" aria-label="Demander le support technique">Demander <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <div class="svc-glow" aria-hidden="true"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TARIFS / PRICING
+    ═══════════════════════════════════════════ -->
+    <section id="tarifs" class="section section-mid" aria-labelledby="tarifs-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Transparent &amp; Abordable</span>
+          <h2 id="tarifs-title">Nos <span class="grad-text">Tarifs</span></h2>
+          <p>Des formules adaptées à chaque besoin, sans mauvaises surprises</p>
+        </div>
+
+        <!-- Billing toggle -->
+        <div class="billing-toggle reveal" role="group" aria-label="Fréquence de facturation">
+          <span>Mensuel</span>
+          <button class="toggle-switch" id="billingToggle" aria-pressed="false" aria-label="Basculer vers annuel">
+            <span class="toggle-thumb"></span>
+          </button>
+          <span>Annuel <em class="save-badge">-20%</em></span>
+        </div>
+
+        <div class="pricing-grid" role="list">
+
+          <!-- Basic -->
+          <div class="price-card reveal" style="--delay:.04s" role="listitem">
+            <div class="price-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></div>
+            <h3 class="price-name">Essentiel</h3>
+            <p class="price-desc">Pour les particuliers et petits besoins IT</p>
+            <div class="price-amount">
+              <span class="price-currency">MAD</span>
+              <span class="price-num" data-monthly="199" data-yearly="159">199</span>
+              <span class="price-period">/mois</span>
+            </div>
+            <ul class="price-features" aria-label="Fonctionnalités incluses">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dépannage PC (1 session/mois)</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Support par email</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Mises à jour logicielles</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Antivirus basique</li>
+              <li class="disabled"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Configuration réseau</li>
+              <li class="disabled"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Support prioritaire</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost btn-full price-btn">Choisir Essentiel</a>
+          </div>
+
+          <!-- Pro (Featured) -->
+          <div class="price-card price-featured reveal" style="--delay:.12s" role="listitem" aria-label="Offre recommandée">
+            <div class="featured-badge">⭐ Populaire</div>
+            <div class="price-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></div>
+            <h3 class="price-name">Professionnel</h3>
+            <p class="price-desc">Pour les PME et professionnels actifs</p>
+            <div class="price-amount">
+              <span class="price-currency">MAD</span>
+              <span class="price-num" data-monthly="449" data-yearly="359">449</span>
+              <span class="price-period">/mois</span>
+            </div>
+            <ul class="price-features" aria-label="Fonctionnalités incluses">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dépannage PC (illimité)</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Support téléphone + email</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Configuration réseau complète</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Installation imprimante</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sécurité avancée</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Intervention sous 24h</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full price-btn">Choisir Pro</a>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="price-card reveal" style="--delay:.20s" role="listitem">
+            <div class="price-icon" aria-hidden="true"><i class="fa-solid fa-building"></i></div>
+            <h3 class="price-name">Entreprise</h3>
+            <p class="price-desc">Pour les entreprises avec besoins intensifs</p>
+            <div class="price-amount">
+              <span class="price-currency">MAD</span>
+              <span class="price-num" data-monthly="899" data-yearly="719">899</span>
+              <span class="price-period">/mois</span>
+            </div>
+            <ul class="price-features" aria-label="Fonctionnalités incluses">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Tout ce qui est dans Pro</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Account manager dédié</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> SLA garanti 4h</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Audit de sécurité mensuel</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Formation équipe incluse</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Rapport mensuel détaillé</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost btn-full price-btn">Contacter pour Devis</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         À PROPOS
+    ═══════════════════════════════════════════ -->
+    <section id="apropos" class="section section-dark" aria-labelledby="apropos-title">
+      <div class="container apropos-wrap">
+
+        <div class="apropos-visual reveal">
+          <div class="ap-frame">
+            <img
+              src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=560&auto=format&fit=crop&q=80"
+              alt="Infrastructure réseau professionnelle"
+              loading="lazy"
+              width="560" height="480"
+              onerror="this.onerror=null;this.src='https://placehold.co/560x480/071528/00d4ff?text=Réseau+IT';"
+            />
+            <div class="ap-corner ap-corner-tl" aria-hidden="true"></div>
+            <div class="ap-corner ap-corner-br" aria-hidden="true"></div>
+          </div>
+          <div class="ap-stats" role="list" aria-label="Statistiques">
+            <div class="ap-stat" role="listitem">
+              <strong class="counter" data-target="2">0</strong><span>Ans de formation</span>
+            </div>
+            <div class="ap-stat" role="listitem">
+              <strong class="counter" data-target="6">0</strong><span>Services actifs</span>
+            </div>
+            <div class="ap-stat" role="listitem">
+              <strong>∞</strong><span>Passion IT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="apropos-content reveal reveal-right">
+          <span class="sec-tag">Qui suis-je ?</span>
+          <h2 id="apropos-title">À <span class="grad-text">Propos</span></h2>
+          <p class="ap-lead">
+            Je m'appelle <strong>Badr</strong>, étudiant en 2ème année Systèmes &amp; Réseaux Informatiques, passionné par l'infrastructure IT et la cybersécurité.
+          </p>
+          <p>Fort d'une formation solide en administration réseau et sécurisation des systèmes, je propose des services IT professionnels accessibles aux particuliers et PME.</p>
+          <p>Mon objectif : un service transparent, réactif et de qualité — votre environnement numérique mérite le meilleur.</p>
+
+          <div class="tech-pills" role="list" aria-label="Technologies maîtrisées">
+            <span class="pill" role="listitem"><i class="fa-brands fa-linux"          aria-hidden="true"></i> Linux</span>
+            <span class="pill" role="listitem"><i class="fa-brands fa-windows"        aria-hidden="true"></i> Windows Server</span>
+            <span class="pill" role="listitem"><i class="fa-solid fa-network-wired"   aria-hidden="true"></i> Cisco</span>
+            <span class="pill" role="listitem"><i class="fa-solid fa-server"          aria-hidden="true"></i> Administration</span>
+            <span class="pill" role="listitem"><i class="fa-solid fa-lock"            aria-hidden="true"></i> Cybersécurité</span>
+            <span class="pill" role="listitem"><i class="fa-solid fa-cloud"           aria-hidden="true"></i> Cloud</span>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" style="margin-top:2rem">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i> Me contacter
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TÉMOIGNAGES
+    ═══════════════════════════════════════════ -->
+    <section id="temoignages" class="section section-mid" aria-labelledby="temoignages-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Ce qu'ils disent</span>
+          <h2 id="temoignages-title">Avis <span class="grad-text">Clients</span></h2>
+          <p>La satisfaction de nos clients est notre meilleure carte de visite</p>
+        </div>
+
+        <div class="testi-grid" role="list">
+
+          <article class="testi-card reveal" style="--delay:.04s" role="listitem">
+            <div class="testi-stars" aria-label="5 étoiles sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testi-text">
+              "Badr a configuré tout notre réseau de bureau en une journée. Très professionnel, explique clairement et résout les problèmes rapidement."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">KA</div>
+              <div>
+                <strong>Karim Alaoui</strong>
+                <span>Gérant, PME Casablanca</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card reveal" style="--delay:.12s" role="listitem">
+            <div class="testi-stars" aria-label="5 étoiles sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testi-text">
+              "Mon PC était totalement bloqué par un virus. Badr l'a récupéré en 2h, installé un antivirus et optimisé Windows. Excellent service !"
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">SB</div>
+              <div>
+                <strong>Sara Benali</strong>
+                <span>Étudiante, Rabat</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card reveal" style="--delay:.20s" role="listitem">
+            <div class="testi-stars" aria-label="5 étoiles sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testi-text">
+              "Réponse rapide, travail soigné et tarifs honnêtes. Notre réseau d'entreprise n'a plus eu de panne depuis l'installation. Je recommande vivement."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">MH</div>
+              <div>
+                <strong>Mohammed Haddad</strong>
+                <span>Directeur Technique, Fès</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         GALERIE
+    ═══════════════════════════════════════════ -->
+    <section id="galerie" class="section section-dark" aria-labelledby="galerie-title">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Portfolio visuel</span>
+          <h2 id="galerie-title">Ma <span class="grad-text">Galerie</span></h2>
+          <p>Équipements et environnements IT avec lesquels je travaille</p>
+        </div>
+
+        <div class="gallery-mosaic" role="list">
+
+          <div class="gal-item gal-wide reveal" style="--delay:.04s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1619420975498-9b5e4be0b67b?w=900&auto=format&fit=crop&q=80"
+              alt="Infrastructure réseau avec câbles organisés" loading="lazy" width="900" height="440"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x440/050e1a/00d4ff?text=Infrastructure+Réseau';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-network-wired"></i> Infrastructure Réseau</div>
+          </div>
+
+          <div class="gal-item reveal" style="--delay:.10s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=500&auto=format&fit=crop&q=80"
+              alt="Câbles RJ45 colorés branchés dans un switch" loading="lazy" width="500" height="340"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x340/050e1a/00ff88?text=Câbles+RJ45';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-plug"></i> Câbles RJ45</div>
+          </div>
+
+          <div class="gal-item reveal" style="--delay:.16s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format&fit=crop&q=80"
+              alt="Composants électroniques d'un PC" loading="lazy" width="500" height="340"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x340/050e1a/00d4ff?text=Composants+PC';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-microchip"></i> Composants PC</div>
+          </div>
+
+          <div class="gal-item gal-tall reveal" style="--delay:.22s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1601445638532-3a6628bc6c23?w=500&auto=format&fit=crop&q=80"
+              alt="Routeur et switch réseau professionnel" loading="lazy" width="500" height="520"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x520/050e1a/00d4ff?text=Routeur+Switch';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-router"></i> Routeur &amp; Switch</div>
+          </div>
+
+          <div class="gal-item reveal" style="--delay:.28s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1625842268584-8f3296236761?w=500&auto=format&fit=crop&q=80"
+              alt="Salle de serveurs datacenter" loading="lazy" width="500" height="340"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x340/050e1a/00ff88?text=Salle+Serveurs';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-server"></i> Salle Serveurs</div>
+          </div>
+
+          <div class="gal-item reveal" style="--delay:.34s" role="listitem">
+            <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?w=500&auto=format&fit=crop&q=80"
+              alt="Technicien IT en support technique" loading="lazy" width="500" height="340"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x340/050e1a/00ff88?text=Support+Technique';" />
+            <div class="gal-cap" aria-hidden="true"><i class="fa-solid fa-headset"></i> Support Technique</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CTA BANNER
+    ═══════════════════════════════════════════ -->
+    <section class="cta-banner section-mid" aria-label="Appel à l'action">
+      <div class="cta-orb cta-orb-1" aria-hidden="true"></div>
+      <div class="cta-orb cta-orb-2" aria-hidden="true"></div>
+      <div class="container cta-inner reveal">
+        <div class="cta-text">
+          <h2>Prêt à <span class="grad-text">optimiser</span> votre infrastructure IT ?</h2>
+          <p>Contactez-moi aujourd'hui pour un diagnostic gratuit et un devis personnalisé.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary btn-lg btn-magnetic">
+            <i class="fa-solid fa-rocket" aria-hidden="true"></i> Démarrer maintenant
+          </a>
+          <a href="tel:+212600000000" class="btn btn-ghost btn-lg">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i> +212 6 00 00 00 00
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="section section-dark" aria-labelledby="contact-title">
+      <div class="container contact-wrap">
+
+        <div class="contact-left reveal">
+          <span class="sec-tag">Parlons-en</span>
+          <h2 id="contact-title">Me <span class="grad-text">Contacter</span></h2>
+          <p class="contact-intro">Un projet, une question ? Envoyez-moi un message, je vous réponds sous 24h.</p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-ico" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+              <div><strong>Localisation</strong><span>Maroc</span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-ico" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+              <div><strong>Email</strong><span>contact@badr-it.ma</span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-ico" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+              <div><strong>Disponibilité</strong><span>Lun – Sam, 9h – 18h</span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-ico" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
+              <div><strong>Téléphone</strong><span>+212 6 00 00 00 00</span></div>
+            </div>
+          </div>
+
+          <div class="socials" role="list" aria-label="Réseaux sociaux">
+            <a href="#" class="social-btn" aria-label="Voir le profil LinkedIn" role="listitem"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Voir le profil GitHub"   role="listitem"><i class="fa-brands fa-github"      aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Contacter sur WhatsApp"  role="listitem"><i class="fa-brands fa-whatsapp"    aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal reveal-right">
+          <!-- Formspree endpoint — remplace l'URL par ton propre ID Formspree -->
+          <form
+            id="contactForm"
+            class="cform"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST"
+            novalidate
+          >
+            <input type="hidden" name="_subject" value="Nouveau message BADR-IT SUPPORT" />
+            <input type="text"   name="_gotcha"  style="display:none" tabindex="-1" aria-hidden="true" />
+
+            <div class="form-row-2">
+              <div class="fgroup">
+                <label for="nom">Nom complet <sup aria-label="obligatoire">*</sup></label>
+                <input type="text"  id="nom"   name="nom"   placeholder="Votre nom" autocomplete="name"  required aria-required="true" aria-describedby="nomErr" />
+                <span class="ferr" id="nomErr"   role="alert" aria-live="assertive"></span>
+              </div>
+              <div class="fgroup">
+                <label for="email">Email <sup aria-label="obligatoire">*</sup></label>
+                <input type="email" id="email" name="email" placeholder="vous@email.com" autocomplete="email" required aria-required="true" aria-describedby="emailErr" />
+                <span class="ferr" id="emailErr" role="alert" aria-live="assertive"></span>
+              </div>
+            </div>
+
+            <div class="fgroup">
+              <label for="sujet">Sujet</label>
+              <input type="text" id="sujet" name="sujet" placeholder="Ex : Installation réseau" />
+            </div>
+
+            <div class="fgroup">
+              <label for="message">Message <sup aria-label="obligatoire">*</sup></label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin..." required aria-required="true" aria-describedby="msgErr"></textarea>
+              <span class="ferr" id="msgErr" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-magnetic" id="submitBtn">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span class="btn-label">Envoyer le message</span>
+              <span class="btn-loading" aria-hidden="true" style="display:none"><i class="fa-solid fa-spinner fa-spin"></i> Envoi…</span>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#accueil" class="logo">
+          <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+          BADR<em>-IT</em> SUPPORT
+        </a>
+        <p>Solutions IT professionnelles et accessibles au Maroc. Réseau · Sécurité · Support.</p>
+        <div class="footer-socials" role="list" aria-label="Réseaux sociaux">
+          <a href="#" class="social-btn social-btn-sm" aria-label="LinkedIn"  role="listitem"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="#" class="social-btn social-btn-sm" aria-label="GitHub"    role="listitem"><i class="fa-brands fa-github"      aria-hidden="true"></i></a>
+          <a href="#" class="social-btn social-btn-sm" aria-label="WhatsApp"  role="listitem"><i class="fa-brands fa-whatsapp"    aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Services">
+        <h4>Services</h4>
+        <a href="#services">Installation Réseau</a>
+        <a href="#services">Configuration Routeur</a>
+        <a href="#services">Dépannage PC</a>
+        <a href="#services">Sécurité Informatique</a>
+        <a href="#services">Support Technique</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Navigation">
+        <h4>Navigation</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#apropos">À Propos</a>
+        <a href="#temoignages">Avis Clients</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-col footer-contact-info">
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Maroc</p>
+        <p><i class="fa-solid fa-envelope"      aria-hidden="true"></i> contact@badr-it.ma</p>
+        <p><i class="fa-solid fa-phone"         aria-hidden="true"></i> +212 6 00 00 00 00</p>
+        <p><i class="fa-solid fa-clock"         aria-hidden="true"></i> Lun – Sam, 9h – 18h</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> BADR-IT SUPPORT — Tous droits réservés</p>
+        <p class="footer-made">Conçu avec <i class="fa-solid fa-heart" aria-hidden="true"></i> au Maroc</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" aria-label="Retour en haut de page">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
